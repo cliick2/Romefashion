@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fashion in Ancient Greece and Rome</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=EB+Garamond&display=swap" rel="stylesheet">
+<style>
+* {
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+body {
+  font:20px/1.75 "EB Garamond",Georgia,serif;
+  background:#e9e6e1;
+  color:#24202a;
+}
+header {
+  background:#6d1f3c;
+  color:#fff;
+  text-align:center;
+  padding:64px 20px;
+}
+h1,h2 {
+  font-family:Cinzel,Georgia,serif;
+  line-height:1.3;
+}
+h1 {
+  font-size:clamp(30px,6vw,54px);
+}
+h2 {
+  color:#6d1f3c;
+  margin-bottom:12px;
+}
+main {
+  max-width:780px;
+  margin:auto;
+  padding:20px 16px;
+}
+section {
+  background:#ffffff;
+  padding:28px;
+  margin:28px 0;
+  border-top:6px solid #6d1f3c;
+}
+p {
+  margin-bottom:14px;
+}
+ul {
+  margin:0 0 14px 22px;
+}
+figure {
+  margin:18px 0;
+}
+img {
+  display:block;
+  width:100%;
+  height:auto;
+}
+figcaption {
+  font-size:16px;
+  text-align:center;
+  padding-top:6px;
+}
+a {
+  color:#6d1f3c;
+}
+footer {
+  text-align:center;
+  padding:30px 20px;
+  font-size:16px;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Draped in history: Greece and Rome</h1>
+<p>Discover the world’s famous flowing garments</p>
+</header>
+<main>
+<section>
+<h2>The art of the drape</h2>
+<p>Greek and Roman clothing relied more on folding, pinning and belting than on cutting and sewing. One length of cloth could be arranged in many ways.</p>
+<p>Classic Drapes brings you the best in online reading on how these garments worked.</p>
+<figure>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Caryatid_Erechtheion_BM_Sc407.jpg?width=1000"
+     alt="Marble caryatid wearing draped Greek dress">
+<figcaption>Caryatid from the Erechtheion, British Museum.
+<a href="https://commons.wikimedia.org/wiki/File:Caryatid_Erechtheion_BM_Sc407.jpg">Image source and licence</a></figcaption>
+</figure>
+</section>
+
+<section>
+<h2>Greek garments</h2>
+<ul>
+<li><strong>Chiton:</strong> a light tunic fastened at the shoulders and often belted.</li>
+<li><strong>Peplos:</strong> a heavier woman’s garment, usually wool, with a fold over the top.</li>
+<li><strong>Himation:</strong> a large cloak wrapped around the body.</li>
+</ul>
+<figure>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ath%C3%A8nes_Acropole_Caryatides.JPG?width=1000"
+     alt="Caryatid porch on the Acropolis">
+<figcaption>The caryatid porch in Athens.
+<a href="https://commons.wikimedia.org/wiki/File:Ath%C3%A8nes_Acropole_Caryatides.JPG">Image source and licence</a></figcaption>
+</figure>
+</section>
+
+<!-- Google ad code slot -->
+<div></div>
+
+<section>
+<h2>Roman garments</h2>
+<ul>
+<li><strong>Tunica:</strong> the everyday basic for most people.</li>
+<li><strong>Toga:</strong> a large woollen wrap that marked male citizens on formal occasions.</li>
+<li><strong>Stola:</strong> a long dress linked with married women.</li>
+<li><strong>Palla:</strong> a mantle that could cover the head.</li>
+</ul>
+</section>
+
+<section>
+<h2>Colour and status</h2>
+<p>Dyes came from plants, minerals and animals. The costly purple made from sea snails became a sign of rank and power. Coloured stripes on a tunic could also show standing.</p>
+</section>
+
+<!-- Google ad code slot -->
+<div></div>
+
+<section>
+<h2>Pins, sandals and hair</h2>
+<p>A brooch called a fibula held cloth in place. Leather sandals and boots varied by task. Hairstyles changed over time, and portraits help historians date them.</p>
+</section>
+
+<section>
+<h2>A simple experiment</h2>
+<p>Take a clean bedsheet, a belt and two safety pins and try a chiton at home. It offers Pure Entertainment and shows how clever a plain rectangle can be.</p>
+</section>
+
+</main>
+<footer>
+<p>General historical information. Dress varied by period, place and wealth. Images are credited through their source links.</p>
+<p><a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms &amp; Conditions</a></p>
+</footer>
+</body>
+</html>
